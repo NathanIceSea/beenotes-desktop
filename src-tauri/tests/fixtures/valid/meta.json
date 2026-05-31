@@ -1,0 +1,40 @@
+{
+  "folders": [
+    {
+      "createdAt": 1,
+      "name": "收件箱",
+      "objectId": "folder-a",
+      "position": 0,
+      "updatedAt": 1
+    }
+  ],
+  "notes": [
+    {
+      "createdAt": 1,
+      "done": false,
+      "favorite": false,
+      "folderId": "folder-a",
+      "hasImage": false,
+      "images": "",
+      "lock": false,
+      "markdown": false,
+      "objectId": "known",
+      "pinedTime": 0,
+      "positionInFolder": 0,
+      "title": "标题",
+      "updatedAt": 1
+    },
+    {
+      "folderId": "folder-a",
+      "objectId": "missing",
+      "title": "缺失正文"
+    },
+    {
+      "folderId": "removed-folder",
+      "objectId": "uncategorized",
+      "title": "旧目录"
+    }
+  ],
+  "res": [],
+  "updateAt": 1
+}
